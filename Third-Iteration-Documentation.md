@@ -7,6 +7,7 @@
 * Organize all documents 
 * Add exception handling 
 
+# Results
 * Finalized algorithms 
 * Quiz Class
 * Quiz attribute per location instead of unnecessary switch statement
